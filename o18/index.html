@@ -831,17 +831,17 @@ const EX = [
  {id:"hoekdruk",cat:"Partijvorm",title:"Hoekdruk: 2 tegen 2 in de hoek",int:"zeer hoog",min:15,kids:"2 teams van 4 + 2 keepers",
   mat:["stick per speler","ballen bij de trainer","2 doelen met keeper","boarding","hesjes in 2 kleuren"],
   doel:"Als duo druk zetten in de hoek: de balbezitter tegen de boarding vastzetten en de bal veroveren.",
-  stappen:["Speel in een hoek van het veld, ongeveer 1/8 van de zaal, met de boarding aan twee kanten. Zet twee doelen met keeper vlak bij de hoek: één tegen de boarding en één aan de open kant, allebei met de opening naar de hoek.","Twee teams van 4: van elk team spelen er 2 in het veld, de andere 2 wachten aan de rand, vlak bij de doelen. Elk team valt aan op één doel.","De trainer staat buiten de boarding bij de hoek en speelt de bal de hoek in. Beide duo's gaan erop af.","Wie de bal heeft, probeert te scoren. Het andere duo zet meteen druk: de eerste sluit de balbezitter op tegen de boarding, de tweede sluit de pass naar de medespeler af.","Een aanval duurt maar 5 tot 10 seconden: na een schot, een doelpunt of als de bal uit is, wisselen spelers uit het veld met wachtenden van hun team, langs de rand. De trainer speelt meteen een nieuwe bal de hoek in."],
+  stappen:["Speel in een hoek van het veld, met de boarding aan twee kanten. Zet twee doelen met keeper haaks op elkaar, zodat ze samen met de boarding een klein veld van ongeveer 1/8 veld in de hoek afsluiten. Elk doel staat met de opening naar het veld.","Partij 2 tegen 2: elk team verdedigt één doel en valt aan op het andere. De andere 2 van elk team zijn passer en staan naast de doelen, aan de rand van het veld.","De trainer staat buiten de boarding bij de hoek en speelt de bal de hoek in. Daarna wordt er gewoon gespeeld.","Het team met de bal mag de eigen passers gebruiken; die spelen direct terug. Het andere team zet meteen druk: de eerste sluit de balbezitter op tegen de boarding, de tweede sluit de pass naar de medespeler af.","Na een doelpunt of als de bal uit is, wisselen de veldspelers met de passers van hun team. De trainer speelt meteen een nieuwe bal de hoek in."],
   kern:"Eerste man in een boog op de bal, zodat de weg uit de hoek dicht is; de tweede sluit de pass af.",
   tips:["Eerste man: loop in een boog op de bal, zodat de weg naar het midden dicht is.","Tweede man: dek de pass naar de vrije medespeler; niet allebei op de bal.","Schouder tegen schouder, niet op de stick slaan.","Balbezitter: lichaam tussen bal en tegenstander en kijk vroeg waar je medespeler staat."],
   makkelijker:["Groter veld, zodat de balbezitter meer ruimte heeft.","De trainer speelt de bal naar een speler in plaats van de hoek in."],
-  moeilijker:["Een doelpunt binnen 5 seconden na balverovering telt dubbel.","De wachtenden spelen langs de rand mee als kaatsers voor het team met de bal."],
-  fig:[{t:"line",d:"M20 176 L20 44 Q20 16 48 16 L292 16"},{t:"goal",x:140,y:30,down:1},{t:"goal",x:196,y:104},
-   {t:"p",x:140,y:44,team:"j"},{t:"p",x:184,y:104,team:"j"},
-   {t:"p",x:48,y:88},{t:"p",x:100,y:136},{t:"p",x:86,y:60,team:"b"},{t:"p",x:66,y:128,team:"b"},
-   {t:"p",x:230,y:36,team:"b"},{t:"p",x:252,y:56,team:"b"},{t:"p",x:160,y:146},{t:"p",x:236,y:120},
-   {t:"a",k:"pass",d:"M12 12 L34 34"},{t:"a",k:"run",d:"M48 82 L40 50"},{t:"a",k:"run",d:"M90 56 Q66 36 52 38"},{t:"a",k:"run",d:"M70 124 Q84 112 92 106"},{t:"a",k:"pass",d:"M44 48 L88 102"},{t:"a",k:"shot",d:"M98 104 L180 104"},
-   {t:"txt",x:4,y:10,s:"T"},{t:"txt",x:200,y:12,s:"boarding"},{t:"txt",x:214,y:140,s:"wachtenden"}]},
+  moeilijker:["Een doelpunt binnen 5 seconden na balverovering telt dubbel.","Zonder passers: puur 2 tegen 2."],
+  fig:[{t:"zone",x:20,y:16,w:150,h:134},{t:"line",d:"M20 176 L20 44 Q20 16 48 16 L292 16"},{t:"goal",x:170,y:56},{t:"goal",x:64,y:150,up:1},
+   {t:"p",x:158,y:56,team:"j"},{t:"p",x:64,y:138,team:"j"},
+   {t:"p",x:60,y:96},{t:"p",x:128,y:120},{t:"p",x:104,y:52,team:"b"},{t:"p",x:118,y:98,team:"b"},
+   {t:"p",x:186,y:28},{t:"p",x:186,y:88,team:"b"},{t:"p",x:34,y:164,team:"b"},{t:"p",x:96,y:164},
+   {t:"a",k:"pass",d:"M12 12 L34 34"},{t:"a",k:"run",d:"M58 90 L40 50"},{t:"a",k:"run",d:"M100 50 Q74 32 58 38"},{t:"a",k:"run",d:"M114 92 Q100 78 88 74"},{t:"a",k:"pass",d:"M46 50 L84 70"},{t:"a",k:"shot",d:"M92 70 L152 58"},
+   {t:"txt",x:4,y:10,s:"T"},{t:"txt",x:228,y:12,s:"boarding"},{t:"txt",x:200,y:120,s:"passers naast"},{t:"txt",x:200,y:130,s:"de doelen"},{t:"txt",x:100,y:12,s:"± 1/8 veld"}]},
 ];
 
 const CAT_ORDER=["Warming-up","Snelheid & coördinatie","Dribbelen","Passen","Schieten","Keeper","Omschakelen","Verdedigen","Partijvorm","Spel","Speciale situaties"];
@@ -945,8 +945,8 @@ const HALL={
     pos.slice(0,f).forEach(([x,y])=>it.push({t:"zone",x:x+.4,y:y+.4,w:19.2,h:9.2},{t:"goal",x:x+1.2,y:y+5,side:"l"},{t:"goal",x:x+18.8,y:y+5,side:"r"}));
     const rest=n-6*f;return{items:it,note:`${f} ${f===1?"veldje":"veldjes"} van 20 × 10 m${rest>0?`, ${rest} ${rest===1?"wissel":"wissels"}`:""}`}},
   "hoekdruk":n=>{const f=Math.min(4,Math.max(1,Math.floor(n/8))),pos=[[0,0,0,0],[30,0,1,0],[0,10,0,1],[30,10,1,1]],it=[];
-    pos.slice(0,f).forEach(([x,y,r,b])=>it.push({t:"zone",x:x+.4,y:y+.4,w:9.2,h:9.2},{t:"goal",x:x+5,y:b?y+8.8:y+1.2,side:b?"b":"t"},{t:"goal",x:r?x+2.5:x+7.5,y:y+5,side:r?"l":"r"}));
-    const rest=n-8*f;return{items:it,note:`${f} ${f===1?"veldje":"veldjes"} van 1/8 zaal (± 10 × 10 m) in de hoeken, met 2 doelen en keepers per veldje; per veldje 2 tegen 2 en 4 wachtenden${rest>0?`; ${rest} ${rest===1?"speler":"spelers"} extra als wachtende`:""}`}},
+    pos.slice(0,f).forEach(([x,y,r,b])=>it.push({t:"zone",x:x+.4,y:y+.4,w:9.2,h:9.2},{t:"goal",x:r?x+1.5:x+8.5,y:b?y+6.5:y+3.5,side:r?"l":"r"},{t:"goal",x:r?x+6.5:x+3.5,y:b?y+1.5:y+8.5,side:b?"t":"b"}));
+    const rest=n-8*f;return{items:it,note:`${f} ${f===1?"veldje":"veldjes"} van 1/8 zaal (± 10 × 10 m) in de hoeken, afgesloten door 2 doelen haaks op elkaar met keepers; per veldje 2 tegen 2 en 4 passers${rest>0?`; ${rest} ${rest===1?"speler":"spelers"} extra als passer`:""}`}},
   "lijnteam":n=>{const f=Math.min(2,Math.max(1,Math.floor(n/10))),it=[];
     for(let i=0;i<f;i++){const x=i*20;
       it.push({t:"zone",x:x+.4,y:5,w:19.2,h:10},{t:"goal",x:x+10,y:5.6,side:"t"},
@@ -1215,7 +1215,7 @@ function svg(ex,uid,still){
   for(const f of cell){
     if(f.t==="zone")out+=`<rect x="${f.x}" y="${f.y}" width="${f.w}" height="${f.h}" rx="4" class="c-zone"/>`;
     if(f.t==="line")out+=`<path d="${f.d}" class="c-line"/>`;
-    if(f.t==="goal"&&f.down){out+=`<path d="M${f.x-14} ${f.y+6} L${f.x-14} ${f.y} L${f.x+14} ${f.y} L${f.x+14} ${f.y+6}" class="c-goal"/>`;continue}
+    if(f.t==="goal"&&(f.down||f.up)){const dy=f.up?-1:1;out+=`<path d="M${f.x-14} ${f.y+6*dy} L${f.x-14} ${f.y} L${f.x+14} ${f.y} L${f.x+14} ${f.y+6*dy}" class="c-goal"/>`;continue}
     if(f.t==="goal"){const dx=f.flip?-1:1;out+=`<path d="M${f.x-6*dx} ${f.y-14} L${f.x} ${f.y-14} L${f.x} ${f.y+14} L${f.x-6*dx} ${f.y+14}" class="c-goal"/>`}
   }
   /* pijlen: gedimd, oplichtend tijdens hun eigen stap, aan het eind allemaal zichtbaar */

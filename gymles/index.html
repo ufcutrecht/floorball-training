@@ -1286,6 +1286,7 @@ function svg(ex,uid,still){
   for(const f of cell){
     if(f.t==="zone")out+=`<rect x="${f.x}" y="${f.y}" width="${f.w}" height="${f.h}" rx="4" class="c-zone"/>`;
     if(f.t==="line")out+=`<path d="${f.d}" class="c-line"/>`;
+    if(f.t==="goal"&&(f.down||f.up)){const dy=f.up?-1:1;out+=`<path d="M${f.x-14} ${f.y+6*dy} L${f.x-14} ${f.y} L${f.x+14} ${f.y} L${f.x+14} ${f.y+6*dy}" class="c-goal"/>`;continue}
     if(f.t==="goal"){const dx=f.flip?-1:1;out+=`<path d="M${f.x-6*dx} ${f.y-14} L${f.x} ${f.y-14} L${f.x} ${f.y+14} L${f.x-6*dx} ${f.y+14}" class="c-goal"/>`}
   }
   /* pijlen: gedimd, oplichtend tijdens hun eigen stap, aan het eind allemaal zichtbaar */
