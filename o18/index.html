@@ -827,7 +827,21 @@ const EX = [
   tips:["Wachtende spelers: start op het moment van balverovering, niet pas als de bal komt.","Roep bij balverovering, zodat iedereen meteen omschakelt.","Speel het overtal uit: dribbel op een verdediger af en speel dan pas af."],
   makkelijker:["Team A mag na balverlies pas na 2 seconden terugverdedigen.","De aanval van team A duurt maximaal 20 seconden."],
   moeilijker:["De counter moet binnen 8 seconden afgerond zijn.","Eén wachtende speler: 4 tegen 4 in de counter."],
-  fig:[{t:"line",d:"M150 12 L150 168"},{t:"goal",x:22,y:90,flip:1},{t:"goal",x:278,y:90},{t:"p",x:34,y:90,team:"j"},{t:"p",x:266,y:90,team:"j"},{t:"p",x:232,y:56,ball:1},{t:"p",x:242,y:132},{t:"p",x:196,y:84},{t:"p",x:156,y:90},{t:"p",x:250,y:84,team:"b"},{t:"p",x:220,y:110,team:"b"},{t:"p",x:212,y:58,team:"b"},{t:"p",x:140,y:20,team:"b"},{t:"p",x:140,y:160,team:"b"},{t:"a",k:"pass",d:"M226 62 L216 102"},{t:"a",k:"dribble",d:"M214 114 Q180 130 150 122"},{t:"a",k:"run",d:"M136 26 Q110 48 90 60"},{t:"a",k:"run",d:"M136 156 Q112 140 92 132"},{t:"a",k:"pass",d:"M146 122 L98 130"},{t:"a",k:"shot",d:"M88 130 L30 98"},{t:"txt",x:156,y:14,s:"4 tegen 3"},{t:"txt",x:8,y:174,s:"balwinst: 5 tegen 4 de andere kant op"},{t:"txt",x:160,y:104,s:"aanspeler"}]}
+  fig:[{t:"line",d:"M150 12 L150 168"},{t:"goal",x:22,y:90,flip:1},{t:"goal",x:278,y:90},{t:"p",x:34,y:90,team:"j"},{t:"p",x:266,y:90,team:"j"},{t:"p",x:232,y:56,ball:1},{t:"p",x:242,y:132},{t:"p",x:196,y:84},{t:"p",x:156,y:90},{t:"p",x:250,y:84,team:"b"},{t:"p",x:220,y:110,team:"b"},{t:"p",x:212,y:58,team:"b"},{t:"p",x:140,y:20,team:"b"},{t:"p",x:140,y:160,team:"b"},{t:"a",k:"pass",d:"M226 62 L216 102"},{t:"a",k:"dribble",d:"M214 114 Q180 130 150 122"},{t:"a",k:"run",d:"M136 26 Q110 48 90 60"},{t:"a",k:"run",d:"M136 156 Q112 140 92 132"},{t:"a",k:"pass",d:"M146 122 L98 130"},{t:"a",k:"shot",d:"M88 130 L30 98"},{t:"txt",x:156,y:14,s:"4 tegen 3"},{t:"txt",x:8,y:174,s:"balwinst: 5 tegen 4 de andere kant op"},{t:"txt",x:160,y:104,s:"aanspeler"}]},
+ {id:"hoekdruk",cat:"Partijvorm",title:"Hoekdruk: 2 tegen 2 met wissels",int:"zeer hoog",min:15,kids:"2 teams van 4",
+  mat:["stick per speler","ballen langs het veld","2 doelen","boarding","hesjes in 2 kleuren"],
+  doel:"Als duo druk zetten in de hoek: de balbezitter tegen de boarding vastzetten en de bal veroveren.",
+  stappen:["Speel op 1/8 van de zaal, in een hoek met boarding om het veld. Aan elke kant staat een doel, zonder keepers.","Twee teams van 4: van elk team staan er 2 in het veld en 2 als wissels langs de boarding.","Speel 2 tegen 2. Na een doelpunt of als de bal uit is, speelt de trainer een nieuwe bal een hoek in, voor het team dat niet scoorde.","Het team zonder bal zet meteen druk: de eerste gaat op de bal en sluit hem in de hoek op, de tweede sluit de pass naar de medespeler af.","Wissel elke 30 tot 40 seconden: de wissels komen erin, de veldspelers gaan langs de zijkant eruit."],
+  kern:"Eerste man in een boog op de bal, zodat de weg uit de hoek dicht is; de tweede sluit de pass af.",
+  tips:["Eerste man: loop in een boog op de bal, zodat de weg naar het midden dicht is.","Tweede man: dek de pass naar de vrije medespeler; niet allebei op de bal.","Schouder tegen schouder, niet op de stick slaan.","Balbezitter: lichaam tussen bal en tegenstander en kijk vroeg waar je medespeler staat."],
+  makkelijker:["Groter veld, zodat de balbezitter meer ruimte heeft.","Korter spelen: wissel om de 20 tot 30 seconden."],
+  moeilijker:["Een doelpunt binnen 5 seconden na balverovering telt dubbel.","De wissels spelen langs de boarding mee als kaatsers voor het team met de bal: druk zetten tegen 2 plus 2."],
+  fig:[{t:"line",d:"M20 14 L280 14 L280 140 L20 140 Z"},{t:"goal",x:28,y:77,flip:1},{t:"goal",x:272,y:77},
+   {t:"p",x:40,y:128,ball:1},{t:"p",x:120,y:44},
+   {t:"p",x:118,y:112,team:"b"},{t:"p",x:180,y:70,team:"b"},
+   {t:"p",x:84,y:156},{t:"p",x:102,y:156},{t:"p",x:126,y:156,team:"b"},{t:"p",x:144,y:156,team:"b"},
+   {t:"a",k:"run",d:"M112 114 Q74 108 56 120"},{t:"a",k:"run",d:"M174 72 Q130 64 98 80"},{t:"a",k:"pass",d:"M48 122 L92 84"},{t:"a",k:"shot",d:"M90 80 L36 77"},
+   {t:"txt",x:24,y:10,s:"1/8 zaal, boarding rondom"},{t:"txt",x:24,y:160,s:"wissels"}]},
 ];
 
 const CAT_ORDER=["Warming-up","Snelheid & coördinatie","Dribbelen","Passen","Schieten","Keeper","Omschakelen","Verdedigen","Partijvorm","Spel","Speciale situaties"];
@@ -863,6 +877,7 @@ const NEED={
   "twee-een":n=>({stick:n,bal:Math.max(10,Math.ceil(n/2)),doel:2,hesje:Math.ceil(n/2)}),
   "drie-twee":n=>({stick:n,bal:Math.max(10,Math.ceil(n/2)),doel:2,hesje:Math.ceil(n/2)}),
   "drie-drie":n=>{const f=Math.max(1,Math.floor(n/8));return{stick:n,bal:3*f,doel:2*f,hesje:4*f}},
+  "hoekdruk":n=>{const f=Math.max(1,Math.floor(n/8));return{stick:n,bal:6*f,doel:2*f,hesje:4*f}},
   "lijnteam":n=>{const f=Math.min(2,Math.max(1,Math.floor(n/10)));return{stick:n,bal:8*f,pion:4*f,doel:f,hesje:6*f}},
   "powerplay":n=>({stick:n,bal:10,doel:1,hesje:5}),
   "partij-thema":n=>({stick:n,bal:6,doel:2,hesje:Math.ceil(n/2)}),
@@ -880,7 +895,7 @@ let N=20; /* standaard 20 spelers */
 try{const v=parseInt(localStorage.getItem("u18-n"),10);if(v>=4&&v<=40)N=v}catch(e){}
 function needText(id){const r=NEED[id](N);return ITEMS.filter(([k])=>r[k]).map(([k,,s,p])=>`${r[k]} ${r[k]===1?s:p}`).join(", ")}
 
-const MAAT={"hoek-doel":"8 × 8 m per hoek","boarding-duel":"halve veld per rij","zone-exit":"40 × 20 m","nazetten":"40 × 20 m","vijf-drie":"20 × 20 m","counter-overtal":"40 × 20 m","een-een-schot":"24 × 14 m, vak 5 × 5 m","forechecking":"20 × 20 m","hoek-een-een":"20 × 20 m","sprint-bal":"20 × 20 m","keeper-rondspelen":"boog op 6–9 m","keeper-achter-doel":"half veld, ruimte achter het doel","keeper-rebound":"4–5 m voor het doel","rondo":"10 × 10 m per vak","vierkant":"8 × 8 m per groepje","schot-beweging":"20 × 20 m","kruis-schieten":"20 × 20 m","rebound":"12 × 20 m","mikko-1":"20 × 20 m","mikko-2":"20 × 20 m","mikko-3":"20 × 20 m","mark-123":"10 × 10 m","twee-een":"40 × 20 m","drie-twee":"40 × 20 m","drie-drie":"20 × 10 m per veldje","lijnteam":"20 × 10 m","powerplay":"20 × 20 m","partij-thema":"40 × 20 m","duel":"40 × 20 m","drie-doelen":"20 × 20 m","parcours":"40 × 20 m","draai-180":"40 × 20 m","halve-cirkel":"20 × 20 m","pionnen-stick":"40 × 20 m","nummer-passen":"20 × 20 m per vak","minuut-passen":"20 × 20 m"};
+const MAAT={"hoekdruk":"1/8 zaal (± 10 × 10 m) per 8 spelers","hoek-doel":"8 × 8 m per hoek","boarding-duel":"halve veld per rij","zone-exit":"40 × 20 m","nazetten":"40 × 20 m","vijf-drie":"20 × 20 m","counter-overtal":"40 × 20 m","een-een-schot":"24 × 14 m, vak 5 × 5 m","forechecking":"20 × 20 m","hoek-een-een":"20 × 20 m","sprint-bal":"20 × 20 m","keeper-rondspelen":"boog op 6–9 m","keeper-achter-doel":"half veld, ruimte achter het doel","keeper-rebound":"4–5 m voor het doel","rondo":"10 × 10 m per vak","vierkant":"8 × 8 m per groepje","schot-beweging":"20 × 20 m","kruis-schieten":"20 × 20 m","rebound":"12 × 20 m","mikko-1":"20 × 20 m","mikko-2":"20 × 20 m","mikko-3":"20 × 20 m","mark-123":"10 × 10 m","twee-een":"40 × 20 m","drie-twee":"40 × 20 m","drie-drie":"20 × 10 m per veldje","lijnteam":"20 × 10 m","powerplay":"20 × 20 m","partij-thema":"40 × 20 m","duel":"40 × 20 m","drie-doelen":"20 × 20 m","parcours":"40 × 20 m","draai-180":"40 × 20 m","halve-cirkel":"20 × 20 m","pionnen-stick":"40 × 20 m","nummer-passen":"20 × 20 m per vak","minuut-passen":"20 × 20 m"};
 EX.forEach(e=>e.maat=MAAT[e.id]);
 const slotPh=k=>k==="warmup"?"warm":k==="partij"?"partij":"kern";
 
@@ -929,6 +944,9 @@ const HALL={
   "drie-drie":n=>{const f=Math.min(4,Math.max(1,Math.floor(n/8))),pos=[[0,0],[20,0],[0,10],[20,10]],it=[];
     pos.slice(0,f).forEach(([x,y])=>it.push({t:"zone",x:x+.4,y:y+.4,w:19.2,h:9.2},{t:"goal",x:x+1.2,y:y+5,side:"l"},{t:"goal",x:x+18.8,y:y+5,side:"r"}));
     const rest=n-6*f;return{items:it,note:`${f} ${f===1?"veldje":"veldjes"} van 20 × 10 m${rest>0?`, ${rest} ${rest===1?"wissel":"wissels"}`:""}`}},
+  "hoekdruk":n=>{const f=Math.min(4,Math.max(1,Math.floor(n/8))),pos=[[0,0],[30,0],[0,10],[30,10]],it=[];
+    pos.slice(0,f).forEach(([x,y])=>it.push({t:"zone",x:x+.4,y:y+.4,w:9.2,h:9.2},{t:"goal",x:x+1.2,y:y+5,side:"l"},{t:"goal",x:x+8.8,y:y+5,side:"r"}));
+    const rest=n-8*f;return{items:it,note:`${f} ${f===1?"veldje":"veldjes"} van 1/8 zaal (± 10 × 10 m) in de hoeken, per veldje 2 tegen 2 met 4 wissels${rest>0?`; ${rest} ${rest===1?"speler":"spelers"} extra als wissel`:""}`}},
   "lijnteam":n=>{const f=Math.min(2,Math.max(1,Math.floor(n/10))),it=[];
     for(let i=0;i<f;i++){const x=i*20;
       it.push({t:"zone",x:x+.4,y:5,w:19.2,h:10},{t:"goal",x:x+10,y:5.6,side:"t"},
@@ -1060,6 +1078,7 @@ const ANIM={
   "twee-een":[{at:0},{at:2.2},{at:.3},{at:3.2},{at:3.8},{at:4}],
   "drie-twee":[{at:0},{at:1},{at:.6},{at:2.1},{at:3.1},{at:1.9},{at:2.2}],
   "drie-drie":[{at:0},{at:.4},{at:1.4},{at:2.4}],
+  "hoekdruk":[{at:0},{at:.2},{at:2},{at:3}],
   "lijnteam":[{at:0},{at:.3},{at:1.4},{at:2.4}],
   "powerplay":[{at:0},{at:1},{at:2},{at:3},{at:1},{at:1}],
   "partij-thema":[{at:0},{at:1},{at:.6},{at:2},{at:3}],
@@ -1479,7 +1498,7 @@ const GEN_TAGS={
   "nummer-passen":["Passen"],"minuut-passen":["Passen"],"pionnen-stick":["Passen","Dribbelen"],"draai-180":["Passen","Dribbelen"],"parcours":["Passen","Schieten"],
   "halve-cirkel":["Schieten","Dribbelen"],"schot-beweging":["Schieten"],"kruis-schieten":["Schieten"],"rebound":["Schieten"],
   "twee-een":["Omschakelen","Schieten"],"drie-twee":["Omschakelen","Verdedigen"],"drie-doelen":["Omschakelen","Verdedigen"],
-  "forechecking":["Verdedigen","Omschakelen"],
+  "forechecking":["Verdedigen","Omschakelen"],"hoekdruk":["Verdedigen","Omschakelen"],
   "hoek-een-een":["Dribbelen","Verdedigen"],"een-een-schot":["Dribbelen","Schieten"],"sprint-bal":["Dribbelen","Schieten"],
   "drie-drie":["Verdedigen","Passen","Omschakelen","Dribbelen"],"lijnteam":["Schieten","Verdedigen","Omschakelen"],
   "powerplay":["Passen","Schieten","Verdedigen"],"partij-thema":GEN_THEMES

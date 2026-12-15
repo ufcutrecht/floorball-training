@@ -968,6 +968,12 @@
    "title": "Counter met overtal: van 4 tegen 3 naar 5 tegen 4",
    "cat": "Omschakelen",
    "phase": "Kern"
+  },
+  {
+   "id": "hoekdruk",
+   "title": "Hoekdruk: 2 tegen 2 met wissels",
+   "cat": "Partijvorm",
+   "phase": "Kern"
   }
  ]
 }
